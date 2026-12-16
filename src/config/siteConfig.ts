@@ -42,17 +42,17 @@ const pages = resolvePageToggles({
 
 export const siteConfig: SiteConfig = {
 	// 站点标题
-	title: "牛逼有时间不玩异环",
+	title: "ysjuejueziのsite",
 
 	// 站点副标题
-	subtitle: "爱玩异环",
+	subtitle: "羽生绝绝子",
 
 	// 站点 URL
 	site_url: "https://ysjuejuezi.xyz",
 
 	// 站点描述
 	description:
-		"异环是世界上最好玩的游戏",
+		"ysjuejueziのsite",
 
 	// 站点关键词
 	keywords: [
@@ -117,7 +117,7 @@ export const siteConfig: SiteConfig = {
 			alt: "🍀",
 		},
 		// 导航栏标题
-		title: "爱玩异环",
+		title: "羽生绝绝子",
 		// 全宽导航栏，导航栏是否占满屏幕宽度
 		widthFull: false,
 		// 导航菜单对齐方式，left：左对齐，center：居中
