@@ -9,10 +9,10 @@ export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/avatar.avif",
 
 	// 名字
-	name: "XiaYe",
+	name: "はにゅうぜつこ",
 
 	// 个人签名
-	bio: "Hello, I'm XiaYe.",
+	bio: "欢迎~我会在这里放置我的汉化经验和日常分享，还在更新ing",
 
 	// 链接配置
 	// 已经预装的图标集：fa7-brands，fa7-regular，fa7-solid，material-symbols，simple-icons
@@ -30,7 +30,7 @@ export const profileConfig: ProfileConfig = {
 		{
 			name: "Email",
 			icon: "fa7-solid:envelope",
-			url: "mailto:xiaye@msn.com",
+			url: "mailto:juejueziyusheng@gmail.com",
 			showName: false,
 		},
 		{
