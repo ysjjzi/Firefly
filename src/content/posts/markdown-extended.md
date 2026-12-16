@@ -3,7 +3,7 @@ title: Markdown 扩展功能
 published: 2026-12-17
 updated: 2026-12-17
 description: "了解 Firefly 中的 Markdown 功能"
-image: ""
+image: ./images/firefly3.avif
 tags: [演示, 示例, Markdown, Firefly]
 category: "文章示例"
 slug: markdown-extended

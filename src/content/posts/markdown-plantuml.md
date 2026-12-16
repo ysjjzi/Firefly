@@ -7,6 +7,7 @@ category: 文章示例
 slug: markdown-plantuml
 series: "Firefly 功能示例2"
 seriesOrder: 4
+image: ./images/firefly3.avif
 ---
 
 ## Markdown 中 PlantUML 图表指南
