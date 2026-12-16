@@ -356,6 +356,7 @@ export default defineConfig({
 	},
 	vite: {
 		plugins: [tailwindcss()],
+		ssr: { noExternal: ["astro", "astro-icon", "@iconify/utils"] },
 		server: {
 			watch: {
 				ignored: ["**/package/**", "**/Firefly-docs/**"],
