@@ -284,7 +284,8 @@ const managerConfigStr = JSON.stringify({
                     .replace(':r', Math.random());
                 if (m.auth) fetchUrl += '&auth=' + m.auth;
 
-                var res = await fetch(fetchUrl);
+                var timeoutSignal = (typeof AbortSignal !== 'undefined' && AbortSignal.timeout) ? AbortSignal.timeout(6000) : undefined;
+                var res = await fetch(fetchUrl, timeoutSignal ? { signal: timeoutSignal } : undefined);
                 if (!res.ok) throw new Error('HTTP ' + res.status);
                 var data = await res.json();
 

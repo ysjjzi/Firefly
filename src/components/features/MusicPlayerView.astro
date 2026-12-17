@@ -75,19 +75,22 @@ const viewConfigStr = JSON.stringify({
         function go() {
             if (fired) return;
             fired = true;
-            document.removeEventListener('pointerdown', go, true);
-            document.removeEventListener('keydown', go, true);
+            document.removeEventListener('pointerdown', onDown, true);
+            document.removeEventListener('keydown', onKey, true);
             mgr.init();
         }
-        document.addEventListener('pointerdown', go, true);
-        document.addEventListener('keydown', go, true);
-
-        function afterLoad() {
-            if (window.requestIdleCallback) window.requestIdleCallback(go, { timeout: 2000 });
-            else setTimeout(go, 800);
+        // 歌单来自第三方 Meting API（国内多数时间连不通），只在用户真正操作播放器时
+        // 才去请求，避免每次打开页面都挂一个几秒钟的转圈
+        function onDown(e) {
+            var t = e.target;
+            if (t && t.closest && t.closest('.music-player-widget, .music-player-navbar, [data-music-trigger]')) go();
         }
-        if (document.readyState === 'complete') afterLoad();
-        else window.addEventListener('load', afterLoad, { once: true });
+        function onKey(e) {
+            if (e.key === 'Enter' || e.key === ' ') go();
+        }
+        document.addEventListener('pointerdown', onDown, true);
+        document.addEventListener('keydown', onKey, true);
+        window.addEventListener('fm:request-init', go);
     }
 
     function initWidget(widget) {
@@ -963,8 +966,12 @@ const viewConfigStr = JSON.stringify({
             // Manager already initialized (late mount) – sync all UI
             syncAll();
         } else {
-            // First widget to mount – show loading and trigger init
-            setLoading(true);
+            // 未加载歌单前不显示转圈：点播放器才真正去拉歌单，避免首屏一直转
+            setLoading(false);
+            widget.addEventListener('pointerdown', function once() {
+                widget.removeEventListener('pointerdown', once);
+                setLoading(true);
+            }, { passive: true });
             scheduleInit();
         }
     }
