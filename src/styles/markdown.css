@@ -227,3 +227,18 @@ body.wallpaper-transparent .custom-md {
   }
 }
 
+
+/* ─── 正文链接（URL）强调色 ────────────────────────────────────────────────
+   文章里的链接默认跟主题主色一致，容易和正文混在一起。
+   这里改成醒目的玫红色 + 加粗 + 虚线下划线，长 URL 允许换行不断版。 */
+.custom-md a:not(.no-styling) {
+  color: #f43f5e;
+  font-weight: 600;
+  text-decoration-color: color-mix(in srgb, #f43f5e 55%, transparent);
+  word-break: break-all;
+}
+
+.custom-md a:not(.no-styling):hover {
+  color: #be123c;
+  text-decoration-color: currentColor;
+}
