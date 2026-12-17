@@ -680,6 +680,9 @@ const seriesData = await getSeriesPosts(entry);
     }
   </script>
 
+  <!-- 评论：紧跟正文，放在上一篇/下一篇与相关推荐之前，更容易看到 -->
+  {entry.data.comment && !entry.data.password && <Comment post={entry} />}
+
   {
     siteConfig.post.postNavigation && (
       <div
@@ -729,6 +732,4 @@ const seriesData = await getSeriesPosts(entry);
     )
   }
 
-  <!-- 评论 -->
-  {entry.data.comment && !entry.data.password && <Comment post={entry} />}
 </MainGridLayout>
