@@ -104,6 +104,12 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 		// 子菜单
 		children: [
 			{
+				name: "资源盘",
+				url: "https://pan.ysjuejuezi.xyz",
+				external: true,
+				icon: "material-symbols:cloud-outline",
+			},
+			{
 				name: "GitHub",
 				url: "https://github.com/ysjjzi",
 				external: true,
