@@ -104,10 +104,10 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 		// 子菜单
 		children: [
 			{
-				name: "社区",
-				url: "https://bbs.ysjuejuezi.xyz",
+				name: "我的评论",
+				url: "https://comment.ysjuejuezi.xyz/me",
 				external: true,
-				icon: "material-symbols:forum-outline",
+				icon: "material-symbols:account-circle-outline",
 			},
 			{
 				name: "资源盘",
