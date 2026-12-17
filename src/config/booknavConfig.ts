@@ -33,8 +33,8 @@ export const booknavConfig: BooknavGroup[] = [
 		items: [
 			{
 				title: "GitHub",
-				url: "https://github.com",
-				desc: "全球最大的代码托管平台",
+				url: "https://github.com/ysjjzi",
+				desc: "我的 GitHub 主页",
 				// icon 字段可以使用 astro-icon 图标库的图标名称
 				// 也可以使用图片 URL 和本地图片路径
 				// 不填则会通过接口自动获取目标站点的 favicon 图标（需要在上面配置）
