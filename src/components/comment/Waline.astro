@@ -49,4 +49,14 @@ const config = {
     border: solid transparent;
     border-width: 0 1px 1px;
   }
+
+  /* 表情图片：后端把表情还原成 Markdown 图片（带 "emoji" 标题），丢失 wl-emoji 类，
+     这里按 Waline 原生尺寸约束，避免被当成普通大图撑开 */
+  .wl-content img[title="emoji"] {
+    display: inline-block;
+    vertical-align: middle;
+    max-width: 1.5em;
+    max-height: 1.5em;
+    margin: 0;
+  }
 </style>
