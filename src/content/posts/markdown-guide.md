@@ -5,7 +5,7 @@ updated: 2026-12-18
 description: "从零开始写一篇博客：标题、列表、表格、代码块、提醒框、公式、图片网格，一份能直接照着抄的 Markdown 速查。"
 image: ./images/firefly1.avif
 tags: [Markdown, 教程, 写作]
-category: "文章示例"
+category: "Markdown 使用教程"
 slug: markdown-guide
 series: "写作教程"
 seriesOrder: 1

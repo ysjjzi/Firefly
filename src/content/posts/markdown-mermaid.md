@@ -4,7 +4,7 @@ published: 2026-12-17
 pinned: false
 description: 一个包含 Mermaid 的 Markdown 博客文章简单示例。
 tags: [Markdown, 博客, Mermaid, Firefly]
-category: 文章示例
+category: "Markdown 使用教程"
 slug: markdown-mermaid
 series: "Firefly 功能示例2"
 seriesOrder: 3
